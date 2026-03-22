@@ -1,0 +1,246 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: #0000ff;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Layout */
+.section, .detail-body, .banner-text {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  border-bottom: 2px solid #9400d3;
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4b0082;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.logo span {
+  color: #9400d3;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #0000ff;
+  font-weight: bold;
+}
+
+nav a.active {
+  color: #9400d3;
+}
+
+/* Typography */
+h1, h2, h3 {
+  color: #4b0082;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+/* Banner & Hero */
+.banner, .detail-hero {
+  background: #fffacd;
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom: 1px solid #ffa500;
+}
+
+.banner h1, .detail-hero h1 {
+  margin-bottom: 10px;
+}
+
+.stats-bar {
+  background: #e0ffff;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #0000ff;
+}
+
+.stat {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+/* Cards */
+.card {
+  border: 1px solid #ffa500;
+  background: #fff;
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.badge {
+  background: #ffff00;
+  padding: 3px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  float: right;
+  color: #000;
+}
+
+.card-footer {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #ffa500;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 18px;
+  margin-right: 10px;
+  color: #008000;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background: #ff0000;
+  color: white;
+  border: 1px solid #ff0000;
+}
+
+.btn-primary:hover {
+  background: #b22222;
+}
+
+.btn-outline {
+  background: white;
+  color: #008000;
+  border: 1px solid #008000;
+}
+
+.btn-lg {
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+/* Forms */
+.form-card {
+  border: 1px solid #0000ff;
+  background: #fff;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #4b0082;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.form-error {
+  color: red;
+  font-size: 12px;
+  display: none;
+  margin-top: 5px;
+}
+
+.alert {
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  display: none;
+}
+
+.alert-success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.alert-error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #9400d3;
+  color: #fff;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+footer a {
+  color: #ffff00;
+}
+
+/* Specific Page Overrides */
+.page-title {
+  text-align: center;
+  padding: 30px 20px;
+  background: #fffacd;
+  border-bottom: 1px solid #ffa500;
+}
+
+.contact-grid {
+  margin-top: 20px;
+}
+
+/* Utilities */
+.info-icon, .card-icon {
+  display: none;
+}

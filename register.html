@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register – LearnHub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <a class="logo" href="index.html">Learn<span>Hub</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="register.html" class="active">Register</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<!-- Page Title -->
+<div class="page-title">
+  <h1>Create Your Account</h1>
+  <p>Join LearnHub and start learning for free today!</p>
+</div>
+
+<!-- Register Form -->
+<div class="section">
+
+  <div id="successMsg" class="alert alert-success">Registration Successful! Welcome to LearnHub.</div>
+  <div id="errorMsg"   class="alert alert-error">Please fix the errors below.</div>
+
+  <div class="form-card">
+
+    <div class="form-group">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="e.g. Ravi Kumar">
+      <span class="form-error" id="nameError">Name is required.</span>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="e.g. ravi@email.com">
+      <span class="form-error" id="emailError">Valid email is required.</span>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" placeholder="e.g. 9876543210" maxlength="10">
+      <span class="form-error" id="phoneError">Enter a valid 10-digit phone number.</span>
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Minimum 6 characters">
+      <span class="form-error" id="passwordError">Password must be at least 6 characters.</span>
+    </div>
+
+    <div class="form-group">
+      <label for="confirm">Confirm Password</label>
+      <input type="password" id="confirm" placeholder="Repeat your password">
+      <span class="form-error" id="confirmError">Passwords do not match.</span>
+    </div>
+
+    <br>
+    <button class="btn btn-primary btn-lg" onclick="validateForm()">
+      Create Account
+    </button>
+
+    <br><br>
+    <p>Already have an account? <a href="#">Login here</a></p>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>Copyright &copy; 2024 <strong>LearnHub</strong>. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
